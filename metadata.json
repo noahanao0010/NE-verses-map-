@@ -1,0 +1,6 @@
+{
+  "name": "Northeast Verse",
+  "description": "Real-time 3D living-world simulation and exploration experience inspired by the landscapes, architecture, weather, and daily life of Northeast India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
